@@ -86,3 +86,4 @@ mood-journal/
 |---|---|---|---|---|
 | [T-1](https://github.com/WellGrove/WellGrove-workspace/issues/1) | [[방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙](<_common/[T-1] [방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙/situation&task.md>) | 전략 | 사업 기획 | 완료 |
 | [T-2](https://github.com/WellGrove/WellGrove-workspace/issues/2) | [[구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포](<_common/[T-2] [구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포/situation&task.md>) | 운영 | 작업 환경 | 완료 |
+| [T-3](https://github.com/WellGrove/WellGrove-workspace/issues/3) | [[구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입](<_common/[T-3] [구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입/situation&task.md>) | 운영 | 작업 환경 | 완료 |
