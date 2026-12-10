@@ -24,6 +24,26 @@
 3. `_templates/ticket/`의 `situation&task.md`, `action.md`, `result.md`를 복사한다. 결정 문서가 필요하면 `decision.md`를 복사해 "~한 이유.md"로 이름을 바꾼다.
 4. README의 티켓 목록에 한 줄을 추가한다.
 
+## 이슈 본문
+
+문서의 원본은 티켓 디렉토리다. 이슈에는 내용을 복사하지 않고, 무슨 일인지와 문서 위치만 쓴다.
+
+- 발행할 때 본문: 목표 한 줄 + 티켓 디렉토리 링크
+
+  ```
+  <situation&task.md의 목표 한 줄>
+
+  문서: [티켓 디렉토리](https://github.com/WellGrove/WellGrove-workspace/tree/main/<URL 인코딩한 디렉토리 경로>)
+  ```
+
+- 닫을 때 댓글: 결과 한 줄 + result.md 링크
+
+  ```
+  결과: <result.md의 목표 대비 결과를 한 줄로>
+
+  [result.md](https://github.com/WellGrove/WellGrove-workspace/blob/main/<URL 인코딩한 result.md 경로>)
+  ```
+
 구현 세부(코드 설명, API 명세 등)는 이 레포가 아니라 서비스 코드 레포에 둔다.
 
 ## 이름 규칙
