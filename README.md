@@ -88,7 +88,7 @@ mood-journal/
 | [T-2](https://github.com/WellGrove/WellGrove-workspace/issues/2) | [[구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포](<_common/[T-2] [구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-3](https://github.com/WellGrove/WellGrove-workspace/issues/3) | [[구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입](<_common/[T-3] [구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-4](https://github.com/WellGrove/WellGrove-workspace/issues/4) | [[리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교](<_common/[T-4] [리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
-| [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5) | [[리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹](<_common/[T-5] [리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 진행 중 |
-| [T-6](https://github.com/WellGrove/WellGrove-workspace/issues/6) | [[구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙](<_common/[T-6] [구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙/situation&task.md>) | 운영 | 작업 환경 | 진행 중 |
+| [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5) | [[리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹](<_common/[T-5] [리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 중단 |
+| [T-6](https://github.com/WellGrove/WellGrove-workspace/issues/6) | [[구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙](<_common/[T-6] [구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-7](https://github.com/WellGrove/WellGrove-workspace/issues/7) | [[오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인](<_common/[T-7] [오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-8](https://github.com/WellGrove/WellGrove-workspace/issues/8) | [[리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계](<_common/[T-8] [리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
