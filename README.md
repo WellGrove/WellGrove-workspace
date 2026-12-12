@@ -102,3 +102,4 @@ mood-journal/
 | [T-6](https://github.com/WellGrove/WellGrove-workspace/issues/6) | [[구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙](<_common/[T-6] [구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-7](https://github.com/WellGrove/WellGrove-workspace/issues/7) | [[오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인](<_common/[T-7] [오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-8](https://github.com/WellGrove/WellGrove-workspace/issues/8) | [[리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계](<_common/[T-8] [리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
+| [T-9](https://github.com/WellGrove/WellGrove-workspace/issues/9) | [[기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계](<_common/[T-9] [기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계/situation&task.md>) | 프로덕트 | 기획 | 진행 중 |
