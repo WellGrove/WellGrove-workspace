@@ -104,3 +104,4 @@ mood-journal/
 | [T-7](https://github.com/WellGrove/WellGrove-workspace/issues/7) | [[오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인](<_common/[T-7] [오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-8](https://github.com/WellGrove/WellGrove-workspace/issues/8) | [[리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계](<_common/[T-8] [리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
 | [T-9](https://github.com/WellGrove/WellGrove-workspace/issues/9) | [[기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계](<_common/[T-9] [기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계/situation&task.md>) | 프로덕트 | 기획 | 완료 |
+| [T-10](https://github.com/WellGrove/WellGrove-workspace/issues/10) | [[리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 진행 중 |
