@@ -10,9 +10,16 @@
   - 개발자님 결정 원문: "추천대로 Scribe만 열고 공개 여부만 리뷰하자"
   - 결정 문서로 남길 것: 없음.
 
+- **레포 이름 결정(가벼운 결정).** TL이 이름 후보 3안을 냈고 개발자님이 정했다. 기존 이름 규칙은 `WellGrove-workspace`, `WellGrove-<Service>`이고 마스터 이름은 `<레포 이름> [Master Agent]`다. ①안은 레포 목록에서 marketing으로 묶여 나란히 보이고 마스터 이름도 바로 읽힌다.
+  - 개발자님 결정 원문: "추천대로 WellGrove-marketing-planning/sns/design로 하자"
+  - 결정: 마케팅 기획팀 `WellGrove-marketing-planning`, SNS 홍보 조직팀 `WellGrove-marketing-sns`, 브랜드·콘텐츠 디자인팀 `WellGrove-marketing-design`
+  - 결정 문서: 따로 쓰지 않는다. 티켓 끝에 이름·공개 여부·역할·규칙·마스터 운영을 묶은 결정 문서 하나를 쓸 예정이다.
+
 ## 시도했다가 버린 것
 - 적대적 리뷰를 아예 하지 않는 안: 되돌릴 수 없는 공개 여부는 한 번은 깨 봐야 해서 버렸다.
 - Task Analyst로 다른 사례를 조사하는 안: 대화로 정할 수 있어 시간만 들어서 버렸다.
+- 레포 이름 ② `WellGrove-mkt-plan/sns/brand`: mkt 줄임말이 바로 읽히지 않아 버렸다.
+- 레포 이름 ③ `WellGrove-planning/sns/design`: 앞으로 생길 서비스 레포 `WellGrove-<Service>`와 헷갈려 버렸다.
 
 ## 막힌 점과 해결
 - 아직 없음.
