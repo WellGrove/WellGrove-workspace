@@ -39,6 +39,8 @@ WellGrove-workspace/
 │     └─ decision.md         # "~한 이유.md"를 쓸 때 복사
 ├─ _common/                  # 여러 서비스에 걸치는 티켓
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
+├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
+│  └─ 공통 규칙.md
 └─ <service-name>/           # 서비스 이름이 정해지면 생성
    └─ [T-n] [작업 종류] 대제목 - 중제목/
       ├─ situation&task.md   # 배경, 문제, 목표, 완료 기준
@@ -92,19 +94,29 @@ mood-journal/
 |---|---|---|---|
 | (아직 없음) | | | |
 
+## 부서 레포 목록
+
+| 부서 | 레포 | 공개 | 맡는 일 |
+|---|---|---|---|
+| 마케팅 | [WellGrove-marketing-planning](https://github.com/WellGrove/WellGrove-marketing-planning) | 공개 | 포지셔닝, 목표·지표, 채널 전략, 캠페인 계획과 결과 요약, 검토를 통과한 문구 |
+| 마케팅 | WellGrove-marketing-sns | 비공개 | 게시글 초안, 게시 일정과 게시, 커뮤니티 운영, 사용자 모집 실무 |
+| 마케팅 | WellGrove-marketing-design | 비공개 | 브랜드 아이덴티티, 시각물, 에셋 원본과 라이선스 관리 |
+
+세 레포는 마케팅 마스터 하나가 맡는다. 결정 배경은 [T-12](https://github.com/WellGrove/WellGrove-workspace/issues/12), 규칙은 [`_marketing/공통 규칙.md`](<_marketing/공통 규칙.md>)에 있다.
+
 ## 티켓 목록
 
 | 번호 | 티켓 | 카테고리 | 상세 과업 | 상태 |
 |---|---|---|---|---|
-| [T-1](https://github.com/WellGrove/WellGrove-workspace/issues/1) | [[방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙](<_common/[T-1] [방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙/situation&task.md>) | 전략 | 사업 기획 | 완료 |
-| [T-2](https://github.com/WellGrove/WellGrove-workspace/issues/2) | [[구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포](<_common/[T-2] [구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포/situation&task.md>) | 운영 | 작업 환경 | 완료 |
-| [T-3](https://github.com/WellGrove/WellGrove-workspace/issues/3) | [[구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입](<_common/[T-3] [구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입/situation&task.md>) | 운영 | 작업 환경 | 완료 |
-| [T-4](https://github.com/WellGrove/WellGrove-workspace/issues/4) | [[리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교](<_common/[T-4] [리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
-| [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5) | [[리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹](<_common/[T-5] [리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 중단 |
-| [T-6](https://github.com/WellGrove/WellGrove-workspace/issues/6) | [[구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙](<_common/[T-6] [구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
-| [T-7](https://github.com/WellGrove/WellGrove-workspace/issues/7) | [[오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인](<_common/[T-7] [오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인/situation&task.md>) | 운영 | 작업 환경 | 완료 |
-| [T-8](https://github.com/WellGrove/WellGrove-workspace/issues/8) | [[리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계](<_common/[T-8] [리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
-| [T-9](https://github.com/WellGrove/WellGrove-workspace/issues/9) | [[기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계](<_common/[T-9] [기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계/situation&task.md>) | 프로덕트 | 기획 | 완료 |
-| [T-10](https://github.com/WellGrove/WellGrove-workspace/issues/10) | [[리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 완료 |
+| [T-12](https://github.com/WellGrove/WellGrove-workspace/issues/12) | [[구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙](<_common/[T-12] [구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-11](https://github.com/WellGrove/WellGrove-workspace/issues/11) | [[기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위](<_common/[T-11] [기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위/situation&task.md>) | 프로덕트 | 기획 | 진행 중 |
-| [T-12](https://github.com/WellGrove/WellGrove-workspace/issues/12) | [[구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙](<_common/[T-12] [구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙/situation&task.md>) | 운영 | 작업 환경 | 진행 중 |
+| [T-10](https://github.com/WellGrove/WellGrove-workspace/issues/10) | [[리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 완료 |
+| [T-9](https://github.com/WellGrove/WellGrove-workspace/issues/9) | [[기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계](<_common/[T-9] [기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계/situation&task.md>) | 프로덕트 | 기획 | 완료 |
+| [T-8](https://github.com/WellGrove/WellGrove-workspace/issues/8) | [[리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계](<_common/[T-8] [리서치] AI 멘탈 케어 첫 사용자 - 확보 방식과 의료 경계/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
+| [T-7](https://github.com/WellGrove/WellGrove-workspace/issues/7) | [[오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인](<_common/[T-7] [오류 조사] AI 작업 방식 - 사이드바 3-Depth 표시 확인/situation&task.md>) | 운영 | 작업 환경 | 완료 |
+| [T-6](https://github.com/WellGrove/WellGrove-workspace/issues/6) | [[구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙](<_common/[T-6] [구조 설계] 이슈 작성 방식 - 본문 양식과 라벨·필드 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
+| [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5) | [[리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹](<_common/[T-5] [리서치] 해결할 문제 선정 - 분야 미정 시장 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 중단 |
+| [T-4](https://github.com/WellGrove/WellGrove-workspace/issues/4) | [[리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교](<_common/[T-4] [리서치] 웰니스 분야 탐색 - 분야별 시장 신호 비교/situation&task.md>) | 리서치 | 고객 니즈 시장 조사 | 완료 |
+| [T-3](https://github.com/WellGrove/WellGrove-workspace/issues/3) | [[구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입](<_common/[T-3] [구조 설계] AI 작업 방식 - 3-Depth 에이전트 구조 도입/situation&task.md>) | 운영 | 작업 환경 | 완료 |
+| [T-2](https://github.com/WellGrove/WellGrove-workspace/issues/2) | [[구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포](<_common/[T-2] [구조 설계] 문서 저장소 분리 - workspace 레포와 서비스 레포/situation&task.md>) | 운영 | 작업 환경 | 완료 |
+| [T-1](https://github.com/WellGrove/WellGrove-workspace/issues/1) | [[방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙](<_common/[T-1] [방향 설정] 프로젝트 방향성 선언 - 문제 정의 우선과 MVP 출시 원칙/situation&task.md>) | 전략 | 사업 기획 | 완료 |
