@@ -41,6 +41,7 @@ WellGrove-workspace/
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
 ├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
 │  └─ 공통 규칙.md
+├─ _core/                    # 공통 시스템(WellGrove Core) 티켓 (첫 티켓과 함께 생성)
 └─ <service-name>/           # 서비스별 티켓. 첫 서비스는 chatbot/ (첫 티켓과 함께 생성)
    └─ [T-n] [작업 종류] 대제목 - 중제목/
       ├─ situation&task.md   # 배경, 문제, 목표, 완료 기준
@@ -95,6 +96,14 @@ mood-journal/
 | AI 챗봇 (서비스 이름 미정) | `chatbot/` | [WellGrove-chatbot](https://github.com/WellGrove/WellGrove-chatbot) (공개) | 개발 시작 전 |
 
 챗봇의 개발, 세부 기획, 출시 준비는 `WellGrove-chatbot [Master Agent]`가 맡는다. 여러 서비스에 걸치는 결정과 서비스 전제는 workspace 마스터가 맡는다(2026-12-30).
+
+### 공통 시스템
+
+| 시스템 | 디렉토리 | 코드 레포 | 하는 일 | 상태 |
+|---|---|---|---|---|
+| WellGrove Core | `_core/` | [WellGrove-Core-System](https://github.com/WellGrove/WellGrove-Core-System) (공개) | 여러 서비스가 함께 쓰는 가입, 로그인, 로그인 확인. 대화는 두지 않는다 | 개발 시작 전 |
+
+Core는 `WellGrove-Core-System [Master Agent]`가 맡고, 챗봇과 함께 먼저 만든다(2026-12-30, 개발자님 결정 원문: "대화는 Core에 두지 않아야 하는 것에 동의한다. 작은 Core와 챗봇을 함께 먼저 구축하자").
 
 ## 부서 레포 목록
 
