@@ -90,7 +90,7 @@ Status 같은 값은 권한이나 기능이 없으면 오류 없이 버려질 �
 
 ### 서비스 디렉토리
 
-영어 kebab-case (예: `mood-journal`). 여러 서비스에 걸치는 티켓은 `_common`에 둔다.
+영어 kebab-case (예: `mood-journal`). 여러 서비스에 걸치는 티켓은 `_common`에 둔다. 챗봇 서비스의 티켓은 `chatbot/`에 둔다.
 
 ### 부서 디렉토리
 

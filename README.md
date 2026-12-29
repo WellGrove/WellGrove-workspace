@@ -41,7 +41,7 @@ WellGrove-workspace/
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
 ├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
 │  └─ 공통 규칙.md
-└─ <service-name>/           # 서비스 이름이 정해지면 생성
+└─ <service-name>/           # 서비스별 티켓. 첫 서비스는 chatbot/ (첫 티켓과 함께 생성)
    └─ [T-n] [작업 종류] 대제목 - 중제목/
       ├─ situation&task.md   # 배경, 문제, 목표, 완료 기준
       ├─ action.md           # 진행 과정
@@ -92,7 +92,9 @@ mood-journal/
 
 | 서비스 | 디렉토리 | 코드 레포 | 상태 |
 |---|---|---|---|
-| (아직 없음) | | | |
+| AI 챗봇 (서비스 이름 미정) | `chatbot/` | [WellGrove-chatbot](https://github.com/WellGrove/WellGrove-chatbot) (공개) | 개발 시작 전 |
+
+챗봇의 개발, 세부 기획, 출시 준비는 `WellGrove-chatbot [Master Agent]`가 맡는다. 여러 서비스에 걸치는 결정과 서비스 전제는 workspace 마스터가 맡는다(2026-12-30).
 
 ## 부서 레포 목록
 
