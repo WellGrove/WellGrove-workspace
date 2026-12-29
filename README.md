@@ -108,6 +108,10 @@ mood-journal/
 
 | 번호 | 티켓 | 카테고리 | 상세 과업 | 상태 |
 |---|---|---|---|---|
+| [T-16](https://github.com/WellGrove/WellGrove-workspace/issues/16) | [[기획] 서비스 마케팅 가이드 - 학습용 가이드북](<_marketing/[T-16] [기획] 서비스 마케팅 가이드 - 학습용 가이드북/situation&task.md>) | 마케팅 | 포지셔닝·메시지, SNS 업로드, 사용자 모집 | 진행 중 |
+| [T-15](https://github.com/WellGrove/WellGrove-workspace/issues/15) | [[리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법](<_marketing/[T-15] [리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법/situation&task.md>) | 마케팅 | SNS 업로드 | 진행 중 |
+| [T-14](https://github.com/WellGrove/WellGrove-workspace/issues/14) | [[디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보](<_marketing/[T-14] [디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 진행 중 |
+| [T-13](https://github.com/WellGrove/WellGrove-workspace/issues/13) | [[디자인] WellGrove 브랜드 - 메인 로고 후보](<_marketing/[T-13] [디자인] WellGrove 브랜드 - 메인 로고 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 진행 중 |
 | [T-12](https://github.com/WellGrove/WellGrove-workspace/issues/12) | [[구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙](<_common/[T-12] [구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-11](https://github.com/WellGrove/WellGrove-workspace/issues/11) | [[기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위](<_common/[T-11] [기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위/situation&task.md>) | 프로덕트 | 기획 | 진행 중 |
 | [T-10](https://github.com/WellGrove/WellGrove-workspace/issues/10) | [[리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 완료 |
