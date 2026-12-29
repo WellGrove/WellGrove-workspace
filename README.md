@@ -101,9 +101,9 @@ mood-journal/
 
 | 시스템 | 디렉토리 | 코드 레포 | 하는 일 | 상태 |
 |---|---|---|---|---|
-| WellGrove Core | `_core/` | [WellGrove-Core-System](https://github.com/WellGrove/WellGrove-Core-System) (공개) | 여러 서비스가 함께 쓰는 가입, 로그인, 로그인 확인. 대화는 두지 않는다 | 개발 시작 전 |
+| WellGrove Core | `_core/` | [WellGrove-core-system](https://github.com/WellGrove/WellGrove-core-system) (공개) | 여러 서비스가 함께 쓰는 가입, 로그인, 로그인 확인. 대화는 두지 않는다 | 개발 시작 전 |
 
-Core는 `WellGrove-Core-System [Master Agent]`가 맡고, 챗봇과 함께 먼저 만든다(2026-12-30, 개발자님 결정 원문: "대화는 Core에 두지 않아야 하는 것에 동의한다. 작은 Core와 챗봇을 함께 먼저 구축하자").
+Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼저 만든다(2026-12-30, 개발자님 결정 원문: "대화는 Core에 두지 않아야 하는 것에 동의한다. 작은 Core와 챗봇을 함께 먼저 구축하자").
 
 ## 부서 레포 목록
 
@@ -122,8 +122,8 @@ Core는 `WellGrove-Core-System [Master Agent]`가 맡고, 챗봇과 함께 먼�
 | [T-17](https://github.com/WellGrove/WellGrove-workspace/issues/17) | [[구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화](<_common/[T-17] [구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화/situation&task.md>) | 운영 | 작업 환경 | 진행 중 |
 | [T-16](https://github.com/WellGrove/WellGrove-workspace/issues/16) | [[기획] 서비스 마케팅 가이드 - 학습용 가이드북](<_marketing/[T-16] [기획] 서비스 마케팅 가이드 - 학습용 가이드북/situation&task.md>) | 마케팅 | 포지셔닝·메시지, SNS 업로드, 사용자 모집 | 진행 중 |
 | [T-15](https://github.com/WellGrove/WellGrove-workspace/issues/15) | [[리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법](<_marketing/[T-15] [리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법/situation&task.md>) | 마케팅 | SNS 업로드 | 진행 중 |
-| [T-14](https://github.com/WellGrove/WellGrove-workspace/issues/14) | [[디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보](<_marketing/[T-14] [디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 진행 중 |
-| [T-13](https://github.com/WellGrove/WellGrove-workspace/issues/13) | [[디자인] WellGrove 브랜드 - 메인 로고 후보](<_marketing/[T-13] [디자인] WellGrove 브랜드 - 메인 로고 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 진행 중 |
+| [T-14](https://github.com/WellGrove/WellGrove-workspace/issues/14) | [[디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보](<_marketing/[T-14] [디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 완료 |
+| [T-13](https://github.com/WellGrove/WellGrove-workspace/issues/13) | [[디자인] WellGrove 브랜드 - 메인 로고 후보](<_marketing/[T-13] [디자인] WellGrove 브랜드 - 메인 로고 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 완료 |
 | [T-12](https://github.com/WellGrove/WellGrove-workspace/issues/12) | [[구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙](<_common/[T-12] [구조 설계] 마케팅 부서 개설 - 레포 구성과 운영 규칙/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-11](https://github.com/WellGrove/WellGrove-workspace/issues/11) | [[기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위](<_common/[T-11] [기획] MVP 초기 기획 - 이어받기·기억 중심 첫 출시 범위/situation&task.md>) | 프로덕트 | 기획 | 완료 |
 | [T-10](https://github.com/WellGrove/WellGrove-workspace/issues/10) | [[리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/situation&task.md>) | 리서치 | 고객 니즈 시장 조사, 벤치마킹 서비스 분석 | 완료 |
