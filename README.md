@@ -119,6 +119,7 @@ Core는 `WellGrove-Core-System [Master Agent]`가 맡고, 챗봇과 함께 먼�
 
 | 번호 | 티켓 | 카테고리 | 상세 과업 | 상태 |
 |---|---|---|---|---|
+| [T-17](https://github.com/WellGrove/WellGrove-workspace/issues/17) | [[구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화](<_common/[T-17] [구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화/situation&task.md>) | 운영 | 작업 환경 | 진행 중 |
 | [T-16](https://github.com/WellGrove/WellGrove-workspace/issues/16) | [[기획] 서비스 마케팅 가이드 - 학습용 가이드북](<_marketing/[T-16] [기획] 서비스 마케팅 가이드 - 학습용 가이드북/situation&task.md>) | 마케팅 | 포지셔닝·메시지, SNS 업로드, 사용자 모집 | 진행 중 |
 | [T-15](https://github.com/WellGrove/WellGrove-workspace/issues/15) | [[리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법](<_marketing/[T-15] [리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법/situation&task.md>) | 마케팅 | SNS 업로드 | 진행 중 |
 | [T-14](https://github.com/WellGrove/WellGrove-workspace/issues/14) | [[디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보](<_marketing/[T-14] [디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 진행 중 |
