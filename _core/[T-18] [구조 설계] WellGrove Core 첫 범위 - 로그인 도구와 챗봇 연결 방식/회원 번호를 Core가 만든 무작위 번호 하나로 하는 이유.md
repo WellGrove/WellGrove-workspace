@@ -29,7 +29,7 @@
 | 서비스마다 다른 무작위 번호 | 개인정보 보호에 더 강하지만, 서비스가 하나인 지금은 만들 코드만 늘어난다 |
 | 구글 식별자를 그대로 사용 | 다른 로그인 수단을 더하거나 구글을 떠날 때 회원 번호가 흔들린다 |
 
-1번과 3번의 근거는 티켓 폴더의 `조사/로그인 도구 비교.md` 3장에 있고, 이 문서를 쓰는 시점에는 아직 공개되지 않았다. 2번은 그 문서에 없다. TL이 [Spring Security 7.2.1 소스](https://github.com/spring-projects/spring-security/blob/7.2.1/oauth2/oauth2-authorization-server/src/main/java/org/springframework/security/oauth2/server/authorization/oidc/web/OidcProviderConfigurationEndpointFilter.java)에서 공통 번호 방식("public")만 안내하는 것을 보고 비교에 더했다.
+1번과 3번의 근거는 [`조사/로그인 도구 비교.md`](<조사/로그인 도구 비교.md>) 3장에 있다. 2번은 그 문서에 없다. TL이 [Spring Security 7.2.1 소스](https://github.com/spring-projects/spring-security/blob/7.2.1/oauth2/oauth2-authorization-server/src/main/java/org/springframework/security/oauth2/server/authorization/oidc/web/OidcProviderConfigurationEndpointFilter.java)에서 공통 번호 방식("public")만 안내하는 것을 보고 비교에 더했다.
 
 ## 영향
 - 도구를 바꿀 때 회원 번호가 유지되는 것은 새 도구가 기존 번호를 `sub`(회원을 가리키는 표준 칸)로 내보낼 수 있을 때다.
