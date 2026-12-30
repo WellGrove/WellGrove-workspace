@@ -41,7 +41,7 @@ WellGrove-workspace/
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
 ├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
 │  └─ 공통 규칙.md
-├─ _core-system/                    # 공통 시스템(WellGrove Core) 티켓 (첫 티켓과 함께 생성)
+├─ _core-system/             # 공통 시스템(WellGrove Core) 티켓 (첫 티켓과 함께 생성)
 └─ <service-name>/           # 서비스별 티켓. 첫 서비스는 chatbot/ (첫 티켓과 함께 생성)
    └─ [T-n] [작업 종류] 대제목 - 중제목/
       ├─ situation&task.md   # 배경, 문제, 목표, 완료 기준
@@ -127,6 +127,7 @@ Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼�
 
 | 번호 | 티켓 | 카테고리 | 상세 과업 | 상태 |
 |---|---|---|---|---|
+| [T-21](https://github.com/WellGrove/WellGrove-workspace/issues/21) | [[기능 구현] WellGrove Core 첫 버전 - 구글 로그인과 회원 확인](<_core-system/[T-21] [기능 구현] WellGrove Core 첫 버전 - 구글 로그인과 회원 확인/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
 | [T-20](https://github.com/WellGrove/WellGrove-workspace/issues/20) | [[기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장](<chatbot/[T-20] [기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
 | [T-19](https://github.com/WellGrove/WellGrove-workspace/issues/19) | [[화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지](<chatbot/[T-19] [화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지/situation&task.md>) | 프로덕트 | UI/UX | 진행 중 |
 | [T-18](https://github.com/WellGrove/WellGrove-workspace/issues/18) | [[구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식](<_core-system/[T-18] [구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식/situation&task.md>) | 프로덕트 | Builder (구현) | 완료 |
