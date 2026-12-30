@@ -23,4 +23,4 @@ WellGrove Core 서버는 Kotlin과 Spring Boot로 만든다.
 
 ## 영향
 - 이 결정은 Core에만 적용한다. 다른 서비스의 서버는 다른 스택으로 할 예정이다.
-- 로그인 도구는 아직 정해지지 않았다. 이 티켓에서 따로 정한다.
+- 로그인 도구는 2026-12-31에 [Spring Authorization Server](<로그인 도구로 Spring Authorization Server를 고른 이유.md>)로 정했다.
