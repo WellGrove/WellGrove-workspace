@@ -41,7 +41,7 @@ WellGrove-workspace/
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
 ├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
 │  └─ 공통 규칙.md
-├─ _core/                    # 공통 시스템(WellGrove Core) 티켓 (첫 티켓과 함께 생성)
+├─ _core-system/                    # 공통 시스템(WellGrove Core) 티켓 (첫 티켓과 함께 생성)
 └─ <service-name>/           # 서비스별 티켓. 첫 서비스는 chatbot/ (첫 티켓과 함께 생성)
    └─ [T-n] [작업 종류] 대제목 - 중제목/
       ├─ situation&task.md   # 배경, 문제, 목표, 완료 기준
@@ -101,7 +101,7 @@ mood-journal/
 
 | 시스템 | 디렉토리 | 코드 레포 | 하는 일 | 상태 |
 |---|---|---|---|---|
-| WellGrove Core | `_core/` | [WellGrove-core-system](https://github.com/WellGrove/WellGrove-core-system) (공개) | 여러 서비스가 함께 쓰는 가입, 로그인, 로그인 확인. 대화는 두지 않는다 | 개발 시작 전 |
+| WellGrove Core | `_core-system/` | [WellGrove-core-system](https://github.com/WellGrove/WellGrove-core-system) (공개) | 여러 서비스가 함께 쓰는 가입, 로그인, 로그인 확인. 대화는 두지 않는다 | 개발 시작 전 |
 
 Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼저 만든다(2026-12-30, 개발자님 결정 원문: "대화는 Core에 두지 않아야 하는 것에 동의한다. 작은 Core와 챗봇을 함께 먼저 구축하자").
 
@@ -129,7 +129,7 @@ Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼�
 |---|---|---|---|---|
 | [T-20](https://github.com/WellGrove/WellGrove-workspace/issues/20) | [[기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장](<chatbot/[T-20] [기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
 | [T-19](https://github.com/WellGrove/WellGrove-workspace/issues/19) | [[화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지](<chatbot/[T-19] [화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지/situation&task.md>) | 프로덕트 | UI/UX | 진행 중 |
-| [T-18](https://github.com/WellGrove/WellGrove-workspace/issues/18) | [[구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식](<_core/[T-18] [구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
+| [T-18](https://github.com/WellGrove/WellGrove-workspace/issues/18) | [[구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식](<_core-system/[T-18] [구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식/situation&task.md>) | 프로덕트 | Builder (구현) | 완료 |
 | [T-17](https://github.com/WellGrove/WellGrove-workspace/issues/17) | [[구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화](<_common/[T-17] [구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-16](https://github.com/WellGrove/WellGrove-workspace/issues/16) | [[기획] 서비스 마케팅 가이드 - 학습용 가이드북](<_marketing/[T-16] [기획] 서비스 마케팅 가이드 - 학습용 가이드북/situation&task.md>) | 마케팅 | 포지셔닝·메시지, SNS 업로드, 사용자 모집 | 진행 중 |
 | [T-15](https://github.com/WellGrove/WellGrove-workspace/issues/15) | [[리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법](<_marketing/[T-15] [리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법/situation&task.md>) | 마케팅 | SNS 업로드 | 진행 중 |
