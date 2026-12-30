@@ -21,7 +21,7 @@ WellGrove가 서비스를 만드는 과정을 기록하는 문서 저장소입�
 - AI는 지난 이야기를 이어받아 사용자의 성찰을 돕는다. 챗봇은 들어오는 입구이고, 기록은 쌓이는 자산이다.
 - 개발자님 결정 원문: "A로 하자"
 - 간판: "AI에게 털어놓은 이야기가 다른 사람에게 공개되지 않는 기록으로 쌓이고, 지난 이야기를 이어 함께 돌아봐요." 간판 아래에는 AI와 외부 AI 사업자가 대화를 처리한다는 사실을 밝히는 보조 문구를 붙인다. 첫 출시 필수 안전장치 14개, 금지 기능·표현은 [T-9 결정 문서](<_common/[T-9] [기획] AI 멘탈 케어 챗봇 전제 - 간판 문구와 의료 경계/간판을 기록 중심 문장으로 정한 이유.md>)에 있다(2026-12-13 확정, 개발자님 결정 원문: "①로 진행한다").
-- 해결할 문제: 「지난 이야기를 이어받지 못하거나, 무엇이 기억되는지 정할 수 없다」 → 「털어놓은 이야기가 어디 남는지 몰라 걸러 말한다」 → 「받아 주지 못하는 대화」 순이다. 첫 출시는 첫째 문제를 중심으로 설계하고 성공 판단도 이 문제로 한다. 근거는 [T-10 결정 문서](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/해결할 문제를 이어받기·기억 중심의 세 문제로 정한 이유.md>)에 있다(2026-12-22 확정, 개발자님 결정 원문: "너의 1번 추천 사항으로 진행한다.").
+- 해결할 문제: 「지난 이야기를 이어받지 못하거나, 무엇이 기억되는지 정할 수 없다」 → 「털어놓은 이야기가 어디 남는지 몰라 걸러 말한다」 → 「받아 주지 못하는 대화」 순이다. 첫 출시는 첫째와 둘째 문제를 중심으로 설계하고, 성공 판단은 첫째 문제 하나로 한다. 근거는 [T-10 결정 문서](<_common/[T-10] [리서치] 해결할 문제 선정 - AI 챗봇 멘탈 케어 니즈와 벤치마킹/해결할 문제를 이어받기·기억 중심의 세 문제로 정한 이유.md>)에 있다(2026-12-22 확정, 개발자님 결정 원문: "너의 1번 추천 사항으로 진행한다.").
 
 티켓을 시작할 때는 범위와 비교 대상이 이 전제와 맞는지 먼저 확인한다. T-4 등 앞선 문서의 "기록·성찰형"이라는 표현은 이 전제를 다 담지 못했다. 그 차이를 확인하지 않아 [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5)가 중단됐다.
 
@@ -105,6 +105,14 @@ mood-journal/
 
 Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼저 만든다(2026-12-30, 개발자님 결정 원문: "대화는 Core에 두지 않아야 하는 것에 동의한다. 작은 Core와 챗봇을 함께 먼저 구축하자").
 
+### 화면 설계
+
+| 레포 | 하는 일 |
+|---|---|
+| [WellGrove-ui-ux](https://github.com/WellGrove/WellGrove-ui-ux) (공개) | 화면 흐름과 모양, 그렇게 설계한 이유와 조사 자료. 티켓 문서는 서비스 디렉토리에 둔다 |
+
+화면 설계는 `WellGrove-ui-ux [Master Agent]`가 맡고, 확정된 화면의 구현은 챗봇 마스터가 맡는다(2026-12-31).
+
 ## 부서 레포 목록
 
 | 부서 | 레포 | 공개 | 맡는 일 |
@@ -122,7 +130,7 @@ Core는 `WellGrove-core-system [Master Agent]`가 맡고, 챗봇과 함께 먼�
 | [T-20](https://github.com/WellGrove/WellGrove-workspace/issues/20) | [[기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장](<chatbot/[T-20] [기능 구현] 챗봇 앱 첫 뼈대 - 로그인 왕복과 메인 페이지 입장/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
 | [T-19](https://github.com/WellGrove/WellGrove-workspace/issues/19) | [[화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지](<chatbot/[T-19] [화면 설계] 챗봇 핵심 흐름 - 로그인부터 대화까지/situation&task.md>) | 프로덕트 | UI/UX | 진행 중 |
 | [T-18](https://github.com/WellGrove/WellGrove-workspace/issues/18) | [[구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식](<_core/[T-18] [구조 설계] WellGrove Core 첫 범위 - 로그인 도구와 챗봇 연결 방식/situation&task.md>) | 프로덕트 | Builder (구현) | 진행 중 |
-| [T-17](https://github.com/WellGrove/WellGrove-workspace/issues/17) | [[구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화](<_common/[T-17] [구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화/situation&task.md>) | 운영 | 작업 환경 | 진행 중 |
+| [T-17](https://github.com/WellGrove/WellGrove-workspace/issues/17) | [[구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화](<_common/[T-17] [구조 설계] 세컨드 브레인 구축 - Obsidian과 비공개 레포 동기화/situation&task.md>) | 운영 | 작업 환경 | 완료 |
 | [T-16](https://github.com/WellGrove/WellGrove-workspace/issues/16) | [[기획] 서비스 마케팅 가이드 - 학습용 가이드북](<_marketing/[T-16] [기획] 서비스 마케팅 가이드 - 학습용 가이드북/situation&task.md>) | 마케팅 | 포지셔닝·메시지, SNS 업로드, 사용자 모집 | 진행 중 |
 | [T-15](https://github.com/WellGrove/WellGrove-workspace/issues/15) | [[리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법](<_marketing/[T-15] [리서치] AI 비서 MUSE 조사 - 우리 서비스 활용 방법/situation&task.md>) | 마케팅 | SNS 업로드 | 진행 중 |
 | [T-14](https://github.com/WellGrove/WellGrove-workspace/issues/14) | [[디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보](<_marketing/[T-14] [디자인] 챗봇 서비스 브랜드 톤 - 말투·색·분위기 후보/situation&task.md>) | 마케팅 | 포지셔닝·메시지 | 완료 |
