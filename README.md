@@ -128,6 +128,7 @@ WellGrove-workspace/
 │     ├─ action.md
 │     ├─ result.md
 │     └─ decision.md         # "~한 이유.md"를 쓸 때 복사
+├─ 업무일지/                  # 하루 업무 기록. <연도>년/<월>월/<일>일_업무일지.md
 ├─ _common/                  # 여러 서비스에 걸치는 티켓
 │  └─ [T-n] [작업 종류] 대제목 - 중제목/
 ├─ _marketing/               # 마케팅 부서 티켓과 공통 규칙 (작업물은 마케팅 레포에)
