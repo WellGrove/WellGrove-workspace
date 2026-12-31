@@ -25,6 +25,97 @@ WellGrove가 서비스를 만드는 과정을 기록하는 문서 저장소입�
 
 티켓을 시작할 때는 범위와 비교 대상이 이 전제와 맞는지 먼저 확인한다. T-4 등 앞선 문서의 "기록·성찰형"이라는 표현은 이 전제를 다 담지 못했다. 그 차이를 확인하지 않아 [T-5](https://github.com/WellGrove/WellGrove-workspace/issues/5)가 중단됐다.
 
+## 시스템 아키텍처
+
+> 2026-12-31 초안. 설계 단계이며 아직 구현하지 않았다. 점선은 아직 정하지 않았거나 나중에 더할 것이다.
+
+```mermaid
+flowchart TB
+    subgraph CLIENT["클라이언트 계층"]
+        APP["챗봇 앱<br/>React Native"]
+    end
+
+    subgraph SERVER["서버 계층"]
+        subgraph CHAT["ChatBot Service"]
+            CHATAPI["챗봇 서버<br/>NestJS<br/>대화 · 기록 · 기억"]
+        end
+        subgraph CORE["Core System"]
+            COREAPI["Core 서버<br/>Kotlin · Spring Boot<br/>회원 확인"]
+            LOGIN["Login Module<br/>Spring Authorization Server"]
+            COREAPI --- LOGIN
+        end
+    end
+
+    subgraph DATA["데이터베이스 계층"]
+        CHATDB[("챗봇 DB<br/>PostgreSQL")]
+        COREDB[("Core DB<br/>PostgreSQL")]
+    end
+
+    subgraph EXTERNAL["외부 서비스"]
+        LLM["외부 LLM<br/>사업자 미정"]
+        GOOGLE["구글 로그인"]
+        SOCIAL["다른 소셜 로그인<br/>추후 연동"]
+    end
+
+    APP -->|"대화"| CHATAPI
+    APP -->|"로그인 시작"| LOGIN
+    CHATAPI -->|"로그인 결과 확인<br/>회원 번호만 받음"| COREAPI
+    CHATAPI --> CHATDB
+    COREAPI --> COREDB
+    CHATAPI -.->|"답변 요청"| LLM
+    LOGIN --> GOOGLE
+    LOGIN -.-> SOCIAL
+```
+
+- Core는 회원과 로그인만 맡는다. 대화와 기억은 챗봇 쪽에만 두고 Core로 보내지 않는다.
+- 서비스마다 데이터베이스를 따로 두고, 다른 서비스의 데이터베이스를 직접 읽지 않는다.
+- 앱은 로그인 뒤 일회용 코드만 받는다. 챗봇 서버가 그 코드로 Core에서 결과를 받아 확인한다.
+
+## 에이전트 구조
+
+> 2026-12-31 초안. 사람인 개발자님이 결정하고, 에이전트는 선택지와 추천을 낸다.
+
+```mermaid
+flowchart TB
+    DEV(["개발자님<br/>모든 결정"])
+    TOP["Top Master Agent<br/>전체 현황 · 서비스 전제 · 질문 모으기"]
+    DEV <--> TOP
+
+    TOP --> COREM["core-system<br/>Master Agent"]
+    TOP --> CHATM["chatbot<br/>Master Agent"]
+    TOP --> UIM["ui-ux<br/>Master Agent"]
+    TOP --> MKTM["marketing<br/>Master Agent"]
+
+    subgraph MKT["마케팅 레포 셋"]
+        PLAN["marketing-planning"]
+        SNS["marketing-sns"]
+        DESIGN["marketing-design"]
+    end
+    MKTM --> PLAN
+    MKTM --> SNS
+    MKTM --> DESIGN
+
+    COREM --> TL
+    CHATM --> TL
+    UIM --> TL
+    MKTM --> TL
+    TL["TL Agent<br/>티켓마다 하나"]
+
+    subgraph SUB["Sub Agent: 필요한 단계만 연다"]
+        direction LR
+        SCRIBE["Scribe<br/>기록"]
+        ANALYST["Task Analyst<br/>조사 · 설계"]
+        BUILDER["Builder<br/>구현"]
+        REVIEW["Adversarial Review<br/>반대 검토"]
+        AIQA["AI QA<br/>시험"]
+        HUMANQA["Human QA<br/>사람 확인 안내"]
+    end
+    TL --> SUB
+```
+
+- 마스터는 레포마다 하나이고, 마케팅은 레포 셋을 마스터 하나가 맡는다.
+- TL과 Sub는 티켓마다 새로 연다. 그림에서는 한 번만 그렸다.
+
 ## 레포 구조
 
 ```
