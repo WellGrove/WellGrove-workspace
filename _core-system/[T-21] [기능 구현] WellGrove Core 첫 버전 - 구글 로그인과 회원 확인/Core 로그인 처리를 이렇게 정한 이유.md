@@ -62,10 +62,12 @@ TL이 다시 따져 추천을 2번으로 바꿨다.
 | 경우 | 값 |
 |---|---|
 | 취소 | `access_denied` |
-| 쓸 수 없는 계정(허용하지 않음, 이메일이 확인되지 않음) | 이름 미정. TL 제안은 `account_not_allowed`이며 챗봇 쪽 답을 기다린다 |
+| 쓸 수 없는 계정(허용하지 않음, 이메일이 확인되지 않음) | `account_not_allowed` |
 | 그 밖의 실패 | `server_error` |
 
-앱에 보일 안내 문구는 [T-20](https://github.com/WellGrove/WellGrove-workspace/issues/20)이 정한다.
+값을 세 가지로 나눈 것은 개발자님의 결정이다. 셋째 값의 이름 `account_not_allowed`는 개발자님 확정이 아니라 챗봇 마스터와 Core 마스터의 합의(2027-01-02, Core 마스터가 전달)다. 앱이 모르는 값을 받으면 `server_error`처럼 다루는 것에도 챗봇 마스터가 동의했다.
+
+앱 안내 문구는 미정이다. 로그인 화면 설계([T-19](https://github.com/WellGrove/WellGrove-workspace/issues/19))에서 정하며, 그 전까지 [T-20](https://github.com/WellGrove/WellGrove-workspace/issues/20)은 제안 문구를 임시로 쓴다.
 
 ### 이유
 
